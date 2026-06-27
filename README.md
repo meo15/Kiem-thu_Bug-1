@@ -1,2 +1,2 @@
-# Ki-m-th---Bug-1
+# Kiem-thu_Bug-1
 Thực hành tool quản lý Bug
